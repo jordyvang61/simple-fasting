@@ -1,0 +1,99 @@
+<div align="center">
+
+<img src="docs/icon.svg" width="112" alt="">
+
+# Simple Fasting
+
+**A clean, simple fasting timer for Android.**<br>
+No ads. No account. No internet access.
+
+[![Latest version](https://img.shields.io/github/v/release/jordyvang61/simple-fasting?label=version&style=flat-square&color=5BD66F&labelColor=30363D)](https://github.com/jordyvang61/simple-fasting/releases/latest)
+![Android 8 or newer](https://img.shields.io/badge/Android-8%2B-6FB7FF?style=flat-square&labelColor=30363D)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-C9A2FF?style=flat-square&labelColor=30363D)](LICENSE)
+
+[![Download for Android](https://img.shields.io/badge/Download_for_Android-5BD66F?style=for-the-badge&logo=android&logoColor=0B0D0E)](https://github.com/jordyvang61/simple-fasting/releases/latest)
+
+<br>
+
+<img src="docs/app-setup.png" width="30%" alt="Simple Fasting ready to start">&nbsp;&nbsp;
+<img src="docs/app-running.png" width="30%" alt="An active fast with elapsed time, the current stage and what’s next">&nbsp;&nbsp;
+<img src="docs/app-stages.png" width="30%" alt="The fasting stages you can read at any time">
+
+</div>
+
+## Why I made this
+
+I wanted to open my phone and see how long it had been since my last meal. I also wanted to know what might be changing in my body as the hours went by. Most fasting apps I tried either skimmed over that part or came with ads, subscriptions and a whole lot of stuff I didn't need.
+
+So I made Simple Fasting with Codex. It's the same idea as [Simple Intervals](https://github.com/jordyvang61/simple-intervals). One job, a clean screen and no sign-up. Completely free.
+
+## How it works
+
+1. **Tap Start.** Choose **Start now** or **Set start time** if you finished eating earlier.
+2. **Check the dial.** The white dot shows where you are in the day. Each coloured arc represents a stage. Tap the card below the dial to read about it.
+3. **Tap End fast** when you're done. Confirm to clear the timer.
+
+Got the time wrong? Tap the start time under the dial to change it.
+
+## Features
+
+- **A large, easy-to-read timer** that keeps your place when you close the app or restart your phone
+- **A 24-hour dial** that turns once a day while the timer keeps counting total hours
+- **21 stages across seven days**, including ten in the first 24 hours
+- **Up next** shows the next topic and roughly how long until it appears
+- **All stages available from the start** through the ⓘ button, even when the timer is off
+
+## What changes during a fast?
+
+Why can hunger come in waves? Where does your blood glucose come from between meals? When does your body start using more fat for energy?
+
+Tap a stage to read the whole explanation on one screen.
+
+<div align="center">
+<img src="docs/app-reading.png" width="320" alt="A stage article with the key change first and more detail below">
+</div>
+
+The times are approximate. These processes overlap, and your last meal and activity can shift the timing. The app measures elapsed time only. The seven days describe the guide's coverage, not a recommended fasting duration.
+
+## Install
+
+1. On your phone, open the [latest release](https://github.com/jordyvang61/simple-fasting/releases/latest) and download the file ending in `.apk`.
+2. Open the file. If Android asks, allow installs from your browser or file manager.
+3. Tap **Install**.
+
+> [!NOTE]
+> Android may show a warning because the app isn't from the Play Store.
+> Updates aren't automatic. To update, install the newer version over the old one.
+
+## Privacy
+
+Simple Fasting saves the start time of your current fast on your phone and clears it when you end the fast. There's no history, account or analytics. The app requests no permissions and has no internet access.
+
+## For developers
+
+<details>
+<summary><b>Build it yourself</b></summary>
+
+<br>
+
+A small Java activity hosts the offline interface in Android System WebView. Android handles the time and date pickers. No Gradle or third-party runtime libraries are required.
+
+You'll need Windows, PowerShell 7, Python 3.10 or newer, JDK 17 and the Android SDK with platform 35 and build-tools 35.0.0.
+
+```powershell
+./build.ps1 -Jdk "C:\path\to\jdk-17" -Sdk "C:\path\to\android-sdk"
+```
+
+You can also set `JAVA_HOME` and `ANDROID_HOME` and run `./build.ps1`. The script generates the offline page, builds `SimpleFasting.apk` and verifies the signature. It creates a local test key on the first run. Keep that key private. A local build signed with your own key can't update the published APK.
+
+To preview the interface, run `python prepare.py` and open `assets/index.html`. Edit `app.html` for the interface or `stages.txt` for the stage text, then regenerate the page.
+
+The optional browser checks use Python Playwright and Brave at its default Windows install location. Run `python -m pip install playwright` and then `python check.py` after generating the page.
+
+</details>
+
+Found a bug or have an idea? [Open an issue](https://github.com/jordyvang61/simple-fasting/issues).
+
+## Licence
+
+Free to use, change and share under the [MIT licence](LICENSE).

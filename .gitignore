@@ -1,0 +1,22 @@
+# Generated assets, build output and local tests
+/assets/
+/build/
+/test*.png
+__pycache__/
+*.apk
+*.idsig
+*.aab
+*.apks
+*.zip
+
+# Local signing and environment files
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.pfx
+*.properties
+.env*
+.idea/
+.vscode/

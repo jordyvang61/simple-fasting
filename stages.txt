@@ -1,0 +1,104 @@
+0|Absorbing your meal|Glucose from your meal is arriving in the blood. Insulin rises and the release of stored fat slows.
+Your body is already changing its fuel mix. With carbohydrate coming in, your muscles take up more glucose and your liver turns down its own glucose output.
+A dip in ketones|If you had ketones circulating before you ate, their concentration can fall quite quickly. Less stored fat is reaching the liver, so it has less material to turn into ketones.
+The first hour|Several compounds linked to fat oxidation can drop sharply in the first hour after a mixed meal. Some begin climbing again while you’re still digesting. The meal’s fat and carbohydrate content helps shape that curve.
+
+2|Fat from your meal|Blood sugar may already be settling while fat from the same meal is still entering circulation.
+The different parts of your meal arrive on different schedules. Around three hours after a mixed meal, the amount of meal-derived triglyceride in circulation can be near its peak.
+Two sources of fat|At this point, more fat in the blood can simply reflect digestion. Insulin may still be holding down the release of fat from your own reserves.
+A longer tail|Some of that incoming fat goes straight to working muscles. Some goes into storage. A larger or fattier meal can stretch this part of the picture well past the point when you stop feeling full.
+
+4|Liver glycogen peaks|Your liver may still be adding to its glucose reserve several hours after you finished eating.
+Even if your blood glucose is close to where it started, the liver can still be putting away glycogen. After a mixed meal, the high point can come around five hours later.
+A change of direction|As the supply from your gut slows, the balance shifts. More glucose starts leaving the liver than is going into storage.
+Different clocks|A walk after dinner can change how much of that meal your muscles use. Two evenings with the same dinner time can leave you with different amounts of stored fuel.
+
+6|Stored glucose takes over|As the last meal contributes less, your liver supplies more of the glucose moving through your blood.
+Insulin usually settles lower. Glucagon has more influence relative to insulin, favouring the release of glucose from liver glycogen.
+Two routes at once|Your liver is also making glucose from lactate, glycerol and some amino acids. That process is already running while there’s still plenty of glycogen available.
+An overnight difference|The glycogen in your muscles mostly stays available to those muscles. A quiet night can draw down liver glycogen while leaving much of your muscle supply intact.
+
+8|Early ketone rise|As more fatty acids reach your liver, small amounts of additional ketones may start appearing in your blood.
+Ketone levels can begin edging up around this point. The early rise is often quite small compared with the change later in a fast.
+A moving balance|Muscles can use ketones as your liver makes them. That means production can increase without a dramatic rise in the amount left circulating.
+The last meal still matters|After a lower-carbohydrate dinner, ketones may rise earlier. A carbohydrate-rich meal can shift that same curve by many hours.
+
+11|The overnight fuel mix|More of your energy may be coming from fat, even if your appetite is following its usual mealtime schedule.
+By the end of a typical overnight gap, the contribution from your last meal has faded. Fatty acids from storage are supplying more energy while the liver keeps glucose available.
+Why hunger comes in waves|If this overlaps a usual mealtime, ghrelin can rise in anticipation of food and decline again. The intensity of hunger can change while the underlying shift in fuel use continues gradually.
+Morning and evening|Your body clock affects appetite independently of time since eating. The same eleven-hour gap can feel quite different after an early dinner than after an early breakfast.
+
+14|Making fresh glucose|Newly made glucose may now supply a substantial share of the glucose entering your bloodstream.
+Around this point, the contribution from fresh glucose can be comparable to the contribution from liver glycogen. The proportions vary considerably between people.
+One fat store, two uses|As stored triglycerides split apart, the fatty acids can fuel muscle. The glycerol released alongside them can become part of a new glucose molecule.
+Carbon on another lap|Some lactate released into your blood travels back to the liver and is rebuilt into glucose. Your muscles can then use that glucose again.
+
+16|More fat in the fuel mix|Your muscles can draw more energy from fatty acids while glucose use gradually falls.
+Across the second half of the first day, the balance often tilts further towards fat. There’s no special switch at sixteen hours. The change can be well underway before you notice anything.
+What’s being used|Some fatty acids go straight into muscle for oxidation. Others travel to the liver, where part of that supply can be turned into ketones. Both routes can pick up together.
+Why the same fast can feel different|Earlier activity affects how much glycogen you’ve used and can change the ketone response. Appetite and perceived energy don’t reliably tell you how much fat you’re using.
+
+18|Faster fat release|More stored fat can enter circulation over the next several hours, even while blood glucose changes very little.
+Between roughly 18 and 24 hours, the rate at which fatty acids and glycerol appear in the blood can increase noticeably. This is one of the more distinct shifts measured during the first day.
+A steady glucose reading|As muscle draws more heavily on fat, less glucose is needed for some of its work. At the same time, fresh glucose is replacing more of the supply that previously came from glycogen.
+Release and use|Some released fatty acids are taken back up and stored again. The increased traffic through fat stores is much larger than the net change in body fat.
+
+22|Less reliance on glycogen|Making glucose from other compounds can now account for more of your glucose supply than releasing stored glycogen.
+Around 22 hours, estimates put newly made glucose at roughly two thirds of total glucose production on average, with wide individual variation. That fraction refers only to glucose. Much of your energy can come from fat at the same time.
+Water shifts too|Glycogen is stored with water. As the reserve shrinks, some of that water shifts as well. This helps explain why early scale changes can be much faster than changes in fat mass.
+Overlapping fuels|While your liver is supplying glucose, it can also be sending out increasing amounts of ketones. Neither process has to finish before the other gets going.
+
+24|Ketones rise more quickly|The slow rise in circulating ketones can steepen as the liver processes more fatty acids.
+Across the first day, ketone concentrations can change quite modestly. Over the following day the curve can become much steeper, although the timing varies widely.
+Two forms of fuel|Your liver releases both acetoacetate and beta-hydroxybutyrate, often called BHB. The balance between them shifts with conditions inside the liver. A blood ketone reading usually captures only BHB.
+The day’s energy use|Using a greater proportion of fat for energy doesn’t necessarily increase total energy expenditure. One reason is that you’re no longer spending as much energy digesting and processing food.
+
+30|Lower circulating insulin|Insulin can level out near the low end of its fasting range while ketone levels continue climbing.
+Some measurements over two days put the lowest average insulin readings around 28–32 hours. Different hormones and fuels reach their turning points at different times.
+A changing signal|Even with little additional change in insulin, the continued flow of fatty acids to the liver can support a further rise in ketones.
+Growth hormone|Growth hormone pulses can become larger during fasting without a corresponding rise in IGF-1. The increase in growth hormone alone doesn’t imply that muscle is being built.
+
+36|Muscle fuel shifts|Muscle is using a different mix of fuels, and its response to insulin can change alongside it.
+Greater fatty acid availability can coincide with muscle taking up less glucose in response to insulin. The amount of insulin circulating and the response to it can both fall together.
+Cellular recycling|At around 36 hours, measurements in human muscle show modest changes in some of the signals linked to autophagy. The response differs with training history.
+What’s still uncertain|Cells recycle components all the time. A buildup of material inside the recycling pathway can mean more is entering or less is being cleared. An elapsed time can’t identify a whole-body peak.
+
+42|Fresh glucose predominates|Most of the glucose entering circulation can now be newly made, even as other tissues rely heavily on fat.
+Around 42 hours, newly made glucose has accounted for more than nine tenths of measured glucose production in some human observations. The remaining contribution from liver glycogen can be small.
+A smaller share from storage|The percentage can rise simply because less stored glycogen is being released. The liver doesn’t need to make glucose ever faster for that fraction to grow.
+Separate reserves|Muscle glycogen can still be available for local use. A low contribution from the liver’s reserve tells you little about how much glycogen a particular muscle has left.
+
+48|Glucose uptake changes|Muscle can temporarily respond less strongly to insulin as it relies more heavily on fat.
+By the second day, lower insulin in the blood can coexist with a reduced ability to take up glucose in response to it. This can be a substantial change over just two days.
+Fuel availability|Circulating fatty acids can follow different patterns in different people, even when measurements of overall fat use look similar. A concentration is only one part of the picture.
+When food returns|Some changes in insulin responsiveness take time to reverse. They can still be measurable after eating resumes, so a reading from this period doesn’t describe your usual baseline.
+
+60|Kidneys supply more glucose|The kidneys can now contribute a sizeable part of the glucose entering circulation alongside the liver.
+At about 60 hours, estimates have put the kidneys’ contribution near a fifth to a quarter of total glucose turnover. Their share was much smaller earlier in the fast.
+Different starting materials|The kidneys can use lactate and glutamine to make glucose. This happens alongside their role in balancing acidity as the mix of circulating fuels changes.
+A wider chemical shift|By this point, changes extend well beyond glucose and ketones. Blood measurements also show shifts in compounds tied to amino acid use and the transport of fatty acids.
+
+72|Protein turnover shifts|Muscle protein balance can become more negative even as fatty acids and ketones supply more energy.
+Around three days, muscle can release more of the amino acid phenylalanine into circulation. At the same time, signalling through mTOR, which helps regulate protein building, can fall.
+Several systems at once|Circulating thyroid-related hormones and the sugar chains attached to some blood proteins can change over this period too. They don’t all move in the same direction or on the same schedule.
+Recycling varies by tissue|Different markers of autophagy in muscle can point in opposite directions. A change in one tissue doesn’t tell you what’s happening in every other organ.
+
+84|The brain uses more ketones|Ketones can now provide a meaningful share of the brain’s energy while glucose remains important.
+After about three and a half days, measured ketone uptake has supplied roughly a quarter of the brain’s energy in a small group of healthy adults. Glucose use fell by a similar proportion.
+A change across the brain|The reduction in glucose use appeared in both grey and white matter. The brain was still drawing on glucose across those regions while taking up much more BHB.
+How it feels|The fuel mix doesn’t predict mental clarity or mood. People can experience concentration and energy quite differently at the same elapsed time.
+
+96|Changes across tissues|By several days, changes in circulating proteins extend beyond the early shifts in glucose and fat use.
+Daily blood measurements during a week without food show a broader pattern of protein changes emerging after the first three days. Some signals shift early, while others take several days to move.
+Different time courses|The proteins involved include some associated with the structures around cells. Their changing levels in the blood reflect several tissues responding on different schedules.
+A wider view|A rising or falling protein concentration can reflect changes in release, use or clearance. That’s why these patterns don’t translate into a single moment of whole-body repair.
+
+120|Gut microbes adapt|With little new food reaching the gut, the mix of nutrients available to microbes changes.
+Over several days, gut microbes have much less access to carbohydrates from food. Some can draw on other material already present in the gut, including compounds from its mucus layer.
+A changing community|The balance between groups of microbes can shift along with the range of compounds they process. These changes have been observed across a week, with no clear onset on a particular day.
+When food returns|Parts of the microbial community can move back towards their earlier composition quite quickly. A substantial temporary shift doesn’t necessarily persist.
+
+144|Strength and endurance diverge|Short bursts of strength and sustained aerobic effort can respond very differently over a week.
+Across a seven-day fast, maximal force in brief muscle tests has sometimes stayed close to baseline while peak oxygen uptake fell. The same person can retain a strong single effort and have less capacity for sustained work.
+Fuel demands change with intensity|At higher intensities, muscles rely more heavily on carbohydrate. A greater reliance on fat at rest doesn’t guarantee the same ability to meet the energy demands of hard exercise.
+Body composition|Changes in measured lean mass over a week include water and glycogen as well as protein. A single measurement can’t separate those contributions.
