@@ -23,7 +23,7 @@ No ads. No accounts. No upsells.
 
 ## Why I made this
 
-I wanted to tell an app when I finished dinner and see how long I'd been fasting. I didn't want to fill out a questionnaire or follow a personalised plan. I was just curious about what might be happening in my body as the hours went by.
+I wanted to tell an app when I finished my last meal and see how long I'd been fasting. I didn't want to fill out a questionnaire or follow a personalised plan. I was just curious about what might be happening in my body as the hours went by.
 
 Some apps covered the big changes, but I could check back six or eight hours later and still be reading the same paragraph. I wanted to know what was happening in between, like why hunger can come and go even when I haven't eaten.
 
@@ -31,11 +31,11 @@ So I used current research on fasting in adults to put together a more detailed 
 
 ## How it works
 
-1. **Tap Start.** Choose **Start now** or **Set start time** if you finished eating earlier.
+1. **Tap Start.** Choose **Start now** or **Set start time** to pick a past or future date and time.
 2. **Check the dial.** The white dot moves clockwise from the top. The bright arc marks your current stage. Tap the card below the dial to read about it.
 3. **Tap End fast** when you're done. Confirm to clear the timer.
 
-Got the time wrong? Tap the start time under the dial to change it.
+For a future start, the dial stays at zero until the time you picked. The timer starts automatically, even if the app is closed. Tap the time below the dial to change it, or tap **Cancel start** to clear a scheduled start.
 
 ## Features
 

@@ -22,8 +22,39 @@ with sync_playwright() as p:
   assert not a.locator('article a,article button,article details').count()
   a.evaluate('back()');a.locator('.guide').wait_for()
  a.evaluate('back()');a.locator('.home').wait_for()
+ def at(local):
+  a.clock.set_fixed_time(a.evaluate("v=>new Date(v).toISOString()",local))
+ def scheduled():
+  assert a.locator('#time').inner_text()=='00:00:00'
+  assert not a.locator('#hand,.panel,.here').count()
+  assert a.locator('footer button').inner_text()=='Cancel start'
+ at('2030-12-31T12:48:00')
+ click('End fast');click('Start');click('Set start time')
+ a.locator('input').fill('2030-12-31T13:00');a.locator('form button').click()
+ scheduled();a.reload();scheduled()
+ a.locator('.edit').click()
+ assert a.locator('input').input_value()=='2030-12-31T13:00'
+ click('Save');scheduled()
+ at('2030-12-31T12:59:59.999');a.evaluate('tick()');scheduled()
+ at('2030-12-31T13:00:00');a.locator('#hand').wait_for()
+ assert a.locator('.summary').count() and a.locator('#time').inner_text()=='00:00:00'
+ a.evaluate('cancelScheduled(start)')
+ assert a.locator('.summary').count()
+ a.locator('.edit').click();a.locator('input').fill('2031-01-01T00:05');click('Save')
+ scheduled();assert 'Tomorrow' in a.locator('.edit').inner_text()
+ a.get_by_label('More information').click()
+ assert not a.locator('.here').count()
+ at('2031-01-01T00:05:00');a.locator('.here').wait_for()
+ a.evaluate('back()');a.locator('.summary').wait_for()
+ at('2031-01-01T00:01:00');a.reload();scheduled()
+ at('2031-01-01T03:08:02');a.reload()
+ assert a.locator('#time').inner_text()=='03:03:02'
+ a.evaluate('begin(Date.now()+60000)');click('Cancel start');a.reload()
+ assert a.locator('footer button').inner_text()=='Start'
  for w,h in [(390,844),(360,740),(320,568),(844,390),(412,915)]:
   a.set_viewport_size(dict(width=w,height=h))
+  a.evaluate('begin(Date.now()+12*60000)');scheduled()
+  assert a.evaluate("()=>{let m=$('main');return m.scrollWidth<=m.clientWidth && m.scrollHeight<=m.clientHeight}")
   print(w,a.evaluate("""()=>{
    let over=0,wide=0;
    phases.forEach(([x,y,label,title],i)=>{

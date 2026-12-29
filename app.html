@@ -102,6 +102,12 @@ button:active{filter:brightness(1.13)}
  .home.idle .number{font-size:min(7.5vh,42px)}
  header.sub:has(+.guide) h1{font-size:24px}
 }
+.home.scheduled .dial{width:min(90vw,54vh,378px)}
+.home.scheduled .dial small{display:block}
+@media(orientation:landscape) and (max-height:615px){
+ .home.scheduled .dial{width:min(52vh,calc(100vh - 176px),296px)}
+ .home.scheduled .hero{padding:0}
+}
 </style>
 <div id="app"></div>
 <script>
@@ -123,7 +129,14 @@ const label=i=>phases[i][2];
 
 const duration=ms=>Math.floor(ms/H)+'h '+Math.floor(ms/60000%60)+'m';
 const dateStr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-function when(t){if(native)return native.localLabel(t);let d=new Date(t),now=new Date(),y=new Date();y.setDate(now.getDate()-1);return (dateStr(d)==dateStr(now)?'Today':dateStr(d)==dateStr(y)?'Yesterday':d.toLocaleDateString(undefined,{day:'numeric',month:'short'}))+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}
+function when(t){
+ if(native)return native.localLabel(t);
+ const d=new Date(t),now=new Date(),near=new Date(now),step=d>now?1:-1;
+ near.setDate(now.getDate()+step);
+ const day=dateStr(d)===dateStr(now)?'Today':dateStr(d)===dateStr(near)?(step===1?'Tomorrow':'Yesterday'):
+   d.toLocaleDateString(undefined,{day:'numeric',month:'short',year:d.getFullYear()===now.getFullYear()?undefined:'numeric'});
+ return day+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})
+}
 function header(title,home=false){return '<header class="'+(home?'':'sub')+'">'+(home?'':'<button class="icon" aria-label="Back" onclick="back()">'+svg('back',26)+'</button>')+'<h1>'+title+'</h1>'+(home?'<button class="icon" aria-label="More information" onclick="go(\'about\')">'+svg('info',26)+'</button>':'')+'</header>'}
 function remember(push){
  if(native)return;
@@ -147,8 +160,8 @@ function row(i){
  return `<button class="card" style="--accent:${color(i)}" onclick="phase(${i})"><span class="mark"></span><span><small class="${current?'here':''}">${label(i)}${current?' · Now':''}</small><b>${phases[i][3]}</b></span>${svg('next',19)}</button>`
 }
 
-function dial(){
- const base=day()*24,now=stage(),active=start&&start<=Date.now();
+function dial(active){
+ const base=day()*24,now=stage();
  let arcs='';
  phases.forEach(([a,b],i)=>{
    const left=Math.max(a,base)-base,right=Math.min(b,base+24)-base;
@@ -159,7 +172,7 @@ function dial(){
  });
  if(now<0)arcs='<circle cx="150" cy="150" r="138" stroke="#46494b" fill="none" stroke-width="7"/>';
  for(let [x,y,t] of [[150,40,0],[267,155,6],[150,270,12],[33,155,18]])arcs+=`<text x="${x}" y="${y}" text-anchor="middle" fill="#a3a9ae" font-size="14">${base+t}</text>`;
- return `<div class="dial"><svg class="face" viewBox="0 0 300 300" aria-hidden="true">${arcs}${active?'<g id="hand"><circle cx="150" cy="12" r="10" fill="#111315"/><circle cx="150" cy="12" r="6.5" fill="#f3f3ef"/></g>':''}</svg><span class="symbol">${active?'Day '+(day()+1):svg('sun',26)}</span><div class="number" id="time">00:00:00</div><small>${start?'Time fasted':'Ready to start'}</small></div>`
+ return `<div class="dial"><svg class="face" viewBox="0 0 300 300" aria-hidden="true">${arcs}${active?'<g id="hand"><circle cx="150" cy="12" r="10" fill="#111315"/><circle cx="150" cy="12" r="6.5" fill="#f3f3ef"/></g>':''}</svg><span class="symbol">${active?'Day '+(day()+1):svg('sun',26)}</span><div class="number" id="time">00:00:00</div><small>${active?'Time fasted':start?'Scheduled':'Ready to start'}</small></div>`
 }
 
 function marker(){return [stage(),day(),start>Date.now(),dateStr(new Date()),new Date().getTimezoneOffset()].join('/')}
@@ -168,18 +181,17 @@ function remaining(end){
  return m===1?'<1 min':'~'+(m>=60?Math.floor(m/60)+'h ':'')+(m%60?m%60+'m':'');
 }
 function home(){
- const i=stage(),item=phases[i],future=start>Date.now(),active=start&&!future;
  prev=marker();
+ const i=stage(),item=phases[i],future=start>Date.now(),active=start&&!future;
  const next=phases[i+1];
  const upcoming=active&&item&&next?`<div class="coming"><span><small>Up next</small>${next[3]}</span><span id="eta"></span></div>`:'';
- const edit=start?`<button class="edit" onclick="edit()">${future?'Correct start time':when(start)} ${svg('edit',17)}</button>`:'';
- const panel=future?'<p class="description" style="padding:16px;margin:0">Your start time is ahead of the clock. Tap Correct start time to change it.</p>':item?`<button class="card summary" onclick="phase(${i})"><div class="cap"><span class="mark"></span>${label(i)}${svg('next',20)}</div><b>${item[3]}</b><p>${item[4]}</p>${upcoming}</button>`:'<p class="description">The seven-day timeline has ended.</p>';
- app.innerHTML=header('Simple Fasting',true)+`<main class="home ${start?'running':'idle'}" style="--accent:${color(i)}"><section class="hero">${future?'<div class="number" id="time">—</div>':dial()}${edit}</section>${start?'<section class="panel">'+panel+'</section>':''}</main>
- <footer>${memoryOnly?'<small>Storage unavailable. Keep this page open.</small>':''}<button class="${start?'secondary':'primary'}" onclick="${start?'finish()':'chooseStart()'}">${start?'End fast':'Start'}</button></footer>`;tick()
+ const edit=start?`<button class="edit" onclick="edit()">${when(start)} ${svg('edit',17)}</button>`:'';
+ const panel=item?`<button class="card summary" onclick="phase(${i})"><div class="cap"><span class="mark"></span>${label(i)}${svg('next',20)}</div><b>${item[3]}</b><p>${item[4]}</p>${upcoming}</button>`:'<p class="description">The seven-day timeline has ended.</p>';
+ app.innerHTML=header('Simple Fasting',true)+`<main class="home ${active?'running':future?'idle scheduled':'idle'}" style="--accent:${color(i)}"><section class="hero">${dial(active)}${edit}</section>${active?'<section class="panel">'+panel+'</section>':''}</main>
+ <footer>${memoryOnly?'<small>Storage unavailable. Keep this page open.</small>':''}<button class="${start?'secondary':'primary'}" onclick="${start?'finish()':'chooseStart()'}">${future?'Cancel start':start?'End fast':'Start'}</button></footer>`;tick()
 }
 
 function tick(){
- if($('#meal input'))$('#meal input').max=localMinute(new Date());
  if(page!=='home'){
    const current=start>0&&start<=Date.now()?stage():-1;
    if(page==='about'){
@@ -194,7 +206,6 @@ function tick(){
    return
  }
  if(!$('dialog')&&prev!==marker()){home();return}
- if(start>Date.now())return;
  if(!start&&$('#time').dataset.fit)return;
  if(start&&$('.edit')&&!$('dialog')){
    const text=when(start)+' ',node=$('.edit').firstChild;
@@ -237,7 +248,7 @@ function render(){
  const body=f[5].map(([heading,copy])=>`<h3>${heading}</h3><p>${copy}</p>`).join('');
  app.innerHTML=header(f[3])+`<main><article class="article"><div class="context" style="color:${color(index)}">${here?'Current stage · ':''}${f[2]}</div><p>${f[4]}</p><p>${f[6]}</p>${body}</article></main>`
 }
-function dismiss(){$('dialog')?.remove()}
+function dismiss(){$('dialog')?.remove();if(page==='home'&&prev!==marker())tick()}
 function modal(content){
  dismiss();app.insertAdjacentHTML('beforeend','<dialog aria-labelledby="prompt">'+content+'<button class="cancel" onclick="dismiss()">Cancel</button></dialog>');
  const box=$('dialog');box.oncancel=e=>{e.preventDefault();dismiss()};box.showModal()
@@ -252,21 +263,33 @@ function edit(){
  if(native){native.edit();return}
  const original=localMinute(new Date(start||Date.now()));
  modal('<h2 id="prompt">Set start time</h2><form id="meal" novalidate><input aria-label="Start time" type="datetime-local" required><button class="primary">'+(start?'Save':'Start')+'</button></form>');
- const field=$('#meal input');field.value=start>Date.now()?localMinute(new Date()):original;field.max=localMinute(new Date());
+ const field=$('#meal input');field.value=original;
  field.oninput=()=>field.setCustomValidity('');
  $('#meal').onsubmit=e=>{
-   e.preventDefault();field.max=localMinute(new Date());field.setCustomValidity('');
+   e.preventDefault();field.setCustomValidity('');
    if(!field.reportValidity())return;
-   if(start&&field.value===original&&start<=Date.now()){dismiss();return}
+   if(start&&field.value===original){dismiss();return}
    const t=+new Date(field.value);
-   if(t<=0||!Number.isFinite(t)||localMinute(new Date(t))!==field.value||t>Date.now()){
-     field.setCustomValidity('Choose a valid local time in the past.');field.reportValidity();return
+   if(t<=0||!Number.isFinite(t)||localMinute(new Date(t))!==field.value){
+     field.setCustomValidity('Choose a valid local time.');field.reportValidity();return
    }
    begin(t)
  };
  field.focus();try{field.showPicker()}catch{}
 }
-function finish(){if(native)native.finishFast();else if(confirm('End fast?\nYou’ve fasted for '+duration(age())+'. Ending clears the timer.'))begin(0)}
+function cancelScheduled(expected){
+ if(start===expected&&start>Date.now())begin(0);
+ else tick()
+}
+function finish(){
+ if(native){native.finishFast();return}
+ if(start>Date.now()){
+   const expected=start;
+   if(confirm('Cancel scheduled start?'))cancelScheduled(expected);
+   return
+ }
+ if(confirm('End fast?\nYou’ve fasted for '+duration(age())+'. Ending clears the timer.'))begin(0)
+}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dialog'))back()});
 window.addEventListener('storage',e=>{if(!native&&e.key==='simpleFast1'){start=+e.newValue||0;stack=[];page='home';home()}});
 render();remember(false);

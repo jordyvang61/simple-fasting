@@ -20,20 +20,31 @@ public final class MainActivity extends Activity {
         @JavascriptInterface public void chooseStart(){runOnUiThread(()->showOptions());}
         @JavascriptInterface public void edit(){runOnUiThread(()->pickMeal());}
         @JavascriptInterface public void finishFast(){runOnUiThread(()->{
-            long elapsed=Math.max(0,System.currentTimeMillis()-Long.parseLong(prefs.getString("start","0")))/60000;
+            long start=Long.parseLong(prefs.getString("start","0"));
+            long now=System.currentTimeMillis();
+            if(start>now){
+                new AlertDialog.Builder(MainActivity.this).setTitle("Cancel scheduled start?")
+                  .setMessage(localLabel(start))
+                  .setNegativeButton("Keep",null).setPositiveButton("Cancel start",(d,w)->
+                      web.evaluateJavascript("cancelScheduled("+start+")",null)).show();
+                return;
+            }
+            long elapsed=(now-start)/60000;
             new AlertDialog.Builder(MainActivity.this).setTitle("End fast?")
               .setMessage("You’ve fasted for "+elapsed/60+"h "+elapsed%60+"m. Ending clears the timer.")
-              .setNegativeButton("Cancel",null).setPositiveButton("End fast",(d,w)->web.evaluateJavascript("begin(0)",null)).show();
+              .setNegativeButton("Cancel",null).setPositiveButton("End fast",(d,w)->
+                  web.evaluateJavascript("if(start==="+start+" && start<=Date.now())begin(0);else tick()",null)).show();
         });}
         @JavascriptInterface public String localLabel(long time){
             Calendar now=Calendar.getInstance(), then=Calendar.getInstance();
             then.setTimeInMillis(time);
-            String day=DateFormat.format("MMM d",then).toString();
+            String day=DateFormat.format(now.get(Calendar.YEAR)==then.get(Calendar.YEAR)?"MMM d":"MMM d, yyyy",then).toString();
+            int step=time>now.getTimeInMillis()?1:-1;
             for(int n=0;n<2;n++){
                 if(now.get(Calendar.YEAR)==then.get(Calendar.YEAR)&&now.get(Calendar.DAY_OF_YEAR)==then.get(Calendar.DAY_OF_YEAR)){
-                    day=n==0?"Today":"Yesterday";break;
+                    day=n==0?"Today":step==1?"Tomorrow":"Yesterday";break;
                 }
-                now.add(Calendar.DATE,-1);
+                now.add(Calendar.DATE,step);
             }
             return day+" · "+DateFormat.getTimeFormat(MainActivity.this).format(then.getTime());
         }
@@ -66,7 +77,7 @@ public final class MainActivity extends Activity {
     private void pickMeal(){
         long saved=Long.parseLong(prefs.getString("start","0"));
         Calendar day=Calendar.getInstance();
-        if(saved>0 && saved<=System.currentTimeMillis())day.setTimeInMillis(saved);
+        if(saved>0)day.setTimeInMillis(saved);
         LinearLayout box=new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
         box.setGravity(Gravity.CENTER);
@@ -79,9 +90,9 @@ public final class MainActivity extends Activity {
         refresh.run();
         date.setOnClickListener(v->{
             DatePickerDialog calendar=new DatePickerDialog(this,(picker,y,m,d)->{
-                day.set(y,m,d);refresh.run();
+                // Keep the date independent of any skipped hour on a daylight saving change.
+                day.set(y,m,d,12,0);refresh.run();
             },day.get(Calendar.YEAR),day.get(Calendar.MONTH),day.get(Calendar.DAY_OF_MONTH));
-            calendar.getDatePicker().setMaxDate(System.currentTimeMillis());
             calendar.show();
         });
         box.addView(date);
@@ -96,7 +107,7 @@ public final class MainActivity extends Activity {
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v->{
             box.requestFocus();clock.clearFocus();
             Calendar orig=Calendar.getInstance();orig.setTimeInMillis(saved);
-            if(saved>0 && saved<=System.currentTimeMillis()
+            if(saved>0
                     && day.get(Calendar.YEAR)==orig.get(Calendar.YEAR)
                     && day.get(Calendar.DAY_OF_YEAR)==orig.get(Calendar.DAY_OF_YEAR)
                     && clock.getHour()==orig.get(Calendar.HOUR_OF_DAY)
@@ -105,8 +116,8 @@ public final class MainActivity extends Activity {
             candidate.set(Calendar.HOUR_OF_DAY,clock.getHour());candidate.set(Calendar.MINUTE,clock.getMinute());
             candidate.set(Calendar.SECOND,0);candidate.set(Calendar.MILLISECOND,0);
             long t=candidate.getTimeInMillis();
-            if(t<=0||t>System.currentTimeMillis()||candidate.get(Calendar.HOUR_OF_DAY)!=clock.getHour()||candidate.get(Calendar.MINUTE)!=clock.getMinute()){
-                Toast.makeText(this,"Choose a valid time in the past",Toast.LENGTH_SHORT).show();return;
+            if(t<=0||candidate.get(Calendar.HOUR_OF_DAY)!=clock.getHour()||candidate.get(Calendar.MINUTE)!=clock.getMinute()){
+                Toast.makeText(this,"Choose a valid local time",Toast.LENGTH_SHORT).show();return;
             }
             web.evaluateJavascript("begin("+t+")",null);dialog.dismiss();
         });
