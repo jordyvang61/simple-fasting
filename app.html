@@ -87,6 +87,21 @@ header{padding:2px 12px 2px 16px}footer{padding:4px 12px 6px}footer .primary,foo
 @media(orientation:landscape) and (max-height:350px){
 .home .dial,.home.running .dial,.home.idle .dial{width:122px}.dial small{display:none}.dial .symbol{top:17%}
 }
+/* The resting screen has just the clock and Start. */
+main.home.idle{display:flex;justify-content:safe center;align-items:center;padding:0 16px}
+.home.idle .dial{width:min(90vw,57vh,378px);min-width:0}
+.home.idle .number{font-size:min(12.5vw,8vh,52px)}
+header.sub{padding-left:8px;gap:4px}
+header.sub h1{letter-spacing:normal}
+header.sub:has(+.guide) h1{font-size:30px}
+.guide .label{margin-bottom:8px}
+button{touch-action:manipulation}
+button:active{filter:brightness(1.13)}
+@media(orientation:landscape) and (max-height:615px){
+ .home.idle .dial{width:min(55vh,calc(100vh - 120px),296px)}
+ .home.idle .number{font-size:min(7.5vh,42px)}
+ header.sub:has(+.guide) h1{font-size:24px}
+}
 </style>
 <div id="app"></div>
 <script>
@@ -109,7 +124,7 @@ const label=i=>phases[i][2];
 const duration=ms=>Math.floor(ms/H)+'h '+Math.floor(ms/60000%60)+'m';
 const dateStr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 function when(t){if(native)return native.localLabel(t);let d=new Date(t),now=new Date(),y=new Date();y.setDate(now.getDate()-1);return (dateStr(d)==dateStr(now)?'Today':dateStr(d)==dateStr(y)?'Yesterday':d.toLocaleDateString(undefined,{day:'numeric',month:'short'}))+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}
-function header(title,home=false){return '<header class="'+(home?'':'sub')+'">'+(home?'':'<button class="icon" aria-label="Back" onclick="back()">'+svg('back',25)+'</button>')+'<h1>'+title+'</h1>'+(home?'<button class="icon" aria-label="More information" onclick="go(\'about\')">'+svg('info',24)+'</button>':'')+'</header>'}
+function header(title,home=false){return '<header class="'+(home?'':'sub')+'">'+(home?'':'<button class="icon" aria-label="Back" onclick="back()">'+svg('back',26)+'</button>')+'<h1>'+title+'</h1>'+(home?'<button class="icon" aria-label="More information" onclick="go(\'about\')">'+svg('info',26)+'</button>':'')+'</header>'}
 function remember(push){
  if(native)return;
  try{history[push?'pushState':'replaceState']({fast:true,page,index,stack,y:$('main')?.scrollTop||0},'')}catch{}
@@ -159,7 +174,7 @@ function home(){
  const upcoming=active&&item&&next?`<div class="coming"><span><small>Up next</small>${next[3]}</span><span id="eta"></span></div>`:'';
  const edit=start?`<button class="edit" onclick="edit()">${future?'Correct start time':when(start)} ${svg('edit',17)}</button>`:'';
  const panel=future?'<p class="description" style="padding:16px;margin:0">Your start time is ahead of the clock. Tap Correct start time to change it.</p>':item?`<button class="card summary" onclick="phase(${i})"><div class="cap"><span class="mark"></span>${label(i)}${svg('next',20)}</div><b>${item[3]}</b><p>${item[4]}</p>${upcoming}</button>`:'<p class="description">The seven-day timeline has ended.</p>';
- app.innerHTML=header('Simple Fasting',true)+`<main class="home ${start?'running':'idle'}" style="--accent:${color(i)}"><section class="hero">${future?'<div class="number" id="time">—</div>':dial()}${edit}</section><section class="panel">${panel}</section></main>
+ app.innerHTML=header('Simple Fasting',true)+`<main class="home ${start?'running':'idle'}" style="--accent:${color(i)}"><section class="hero">${future?'<div class="number" id="time">—</div>':dial()}${edit}</section>${start?'<section class="panel">'+panel+'</section>':''}</main>
  <footer>${memoryOnly?'<small>Storage unavailable. Keep this page open.</small>':''}<button class="${start?'secondary':'primary'}" onclick="${start?'finish()':'chooseStart()'}">${start?'End fast':'Start'}</button></footer>`;tick()
 }
 
@@ -180,12 +195,14 @@ function tick(){
  }
  if(!$('dialog')&&prev!==marker()){home();return}
  if(start>Date.now())return;
+ if(!start&&$('#time').dataset.fit)return;
  if(start&&$('.edit')&&!$('dialog')){
    const text=when(start)+' ',node=$('.edit').firstChild;
    if(node&&node.nodeValue!==text)node.nodeValue=text
  }
  const ms=age(),h=Math.floor(ms/H);
- $('#time').textContent=pad(h)+':'+pad(Math.floor(ms/60000%60))+':'+pad(Math.floor(ms/1000%60));
+ const clock=pad(h)+':'+pad(Math.floor(ms/60000%60))+':'+pad(Math.floor(ms/1000%60));
+ if($('#time').textContent!==clock)$('#time').textContent=clock;
  const num=$('#time'),face=$('.dial');
  if(face){
    const key=[face.clientWidth,h.toString().length,window.innerHeight,window.innerWidth].join();
@@ -198,7 +215,12 @@ function tick(){
     }
    }
  }
- if($('#eta')&&phases[stage()])$('#eta').textContent=''+remaining(phases[stage()][1]);if($('#hand'))$('#hand').setAttribute('transform','rotate('+ms/H%24*15+' 150 150)')
+ const eta=$('#eta'),current=phases[stage()];
+ if(eta&&current){
+   const text=remaining(current[1]);
+   if(eta.textContent!==text)eta.textContent=text;
+ }
+ if($('#hand'))$('#hand').setAttribute('transform','rotate('+ms/H%24*15+' 150 150)')
 }
 function render(){
  if(page==='home')return home();
@@ -247,14 +269,8 @@ function edit(){
 function finish(){if(native)native.finishFast();else if(confirm('End fast?\nYou’ve fasted for '+duration(age())+'. Ending clears the timer.'))begin(0)}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dialog'))back()});
 window.addEventListener('storage',e=>{if(!native&&e.key==='simpleFast1'){start=+e.newValue||0;stack=[];page='home';home()}});
-render();remember(false);setInterval(tick,500);
+render();remember(false);
+setInterval(()=>{if(!document.hidden&&(start||$('#meal')))tick()},500);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 window.addEventListener('resize',()=>{if($('#time'))$('#time').dataset.fit='';tick()});
 </script></html>
-
-
-
-
-
-
-
-

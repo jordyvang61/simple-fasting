@@ -32,7 +32,7 @@ So I used current research on fasting in adults to put together a more detailed 
 ## How it works
 
 1. **Tap Start.** Choose **Start now** or **Set start time** if you finished eating earlier.
-2. **Check the dial.** The white dot shows where you are in the day. Each coloured arc represents a stage. Tap the card below the dial to read about it.
+2. **Check the dial.** The white dot moves clockwise from the top. The bright arc marks your current stage. Tap the card below the dial to read about it.
 3. **Tap End fast** when you're done. Confirm to clear the timer.
 
 Got the time wrong? Tap the start time under the dial to change it.
@@ -40,7 +40,7 @@ Got the time wrong? Tap the start time under the dial to change it.
 ## Features
 
 - **A large, easy-to-read timer** that keeps your place when you close the app or restart your phone
-- **A 24-hour dial** that turns once a day while the timer keeps counting total hours
+- **A 24-hour dial** that starts a new lap every day while the timer keeps counting total hours
 - **21 stages across seven days**, including ten in the first 24 hours
 - **Up next** shows the next topic and roughly how long until it appears
 - **All stages available from the start** through the ⓘ button, even when the timer is off
@@ -95,6 +95,8 @@ The optional browser checks use Python Playwright and Brave at its default Windo
 </details>
 
 Found a bug or have an idea? [Open an issue](https://github.com/jordyvang61/simple-fasting/issues).
+
+For a repeating work and rest timer, try [Simple Intervals](https://github.com/jordyvang61/simple-intervals).
 
 ## Licence
 

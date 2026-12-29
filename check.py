@@ -6,7 +6,9 @@ with sync_playwright() as p:
  errors=[];a.on('pageerror',lambda e:errors.append(str(e)))
  a.set_default_timeout(2000);a.goto((Path(__file__).resolve().parent/'assets/index.html').as_uri())
  def click(n):a.get_by_text(n,exact=True).click()
- assert a.locator('.home button').count()==1
+ assert a.locator('.home button').count()==0
+ assert a.locator('.panel').count()==0
+ assert a.locator('footer button').inner_text()=='Start'
  click('Start');click('Cancel');click('Start');click('Set start time')
  a.locator('input').fill('2025-01-01T20:20');a.locator('form button').click()
  assert 'ended' in a.locator('.panel').inner_text()
@@ -36,4 +38,3 @@ with sync_playwright() as p:
   a.wait_for_timeout(300);a.screenshot(path='test'+str(w)+'.png')
  assert not errors,errors
  b.close()
-
