@@ -23,9 +23,9 @@ No ads. No account. No internet access.
 
 ## Why I made this
 
-I wanted to open my phone and see how long it had been since my last meal. I also wanted to know what might be changing in my body as the hours went by. Most fasting apps I tried either skimmed over that part or came with ads, subscriptions and a whole lot of stuff I didn't need.
+I wanted a simple fasting timer. No accounts, ads, upsells, questionnaires or personalised plans. Just the time since my last meal and a rough idea of what was happening in my body.
 
-So I made Simple Fasting with Codex. It's the same idea as [Simple Intervals](https://github.com/jordyvang61/simple-intervals). One job, a clean screen and no sign-up. Completely free.
+Some apps showed me the same stage for six or eight hours. So I used current research to break the timeline down into more stages. Having something new to read every few hours helps me stay motivated, especially early on.
 
 ## How it works
 
