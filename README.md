@@ -23,9 +23,11 @@ No ads. No accounts. No upsells.
 
 ## Why I made this
 
-I wanted to see how long it had been since my last meal and get a rough idea of what was happening in my body. I didn't need a questionnaire or a personalised plan.
+I wanted to tell an app when I finished dinner and see how long I'd been fasting. I didn't want to fill out a questionnaire or follow a personalised plan. I was just curious about what might be happening in my body as the hours went by.
 
-Some apps showed me the same stage for six or eight hours. So I used current research to break the timeline down into more stages. Having something new to read every few hours helps me stay motivated, especially early on.
+Some apps covered the big changes, but I could check back six or eight hours later and still be reading the same paragraph. I wanted to know what was happening in between, like why hunger can come and go even when I haven't eaten.
+
+So I used current research on fasting in adults to put together a more detailed timeline. I paid particular attention to the first day, when I find it hardest to stick with a fast. Having something new to read every few hours helps keep me motivated.
 
 ## How it works
 
