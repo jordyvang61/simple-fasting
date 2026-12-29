@@ -5,7 +5,7 @@
 # Simple Fasting
 
 **A clean, simple fasting timer for Android.**<br>
-No ads. No account. No internet access.
+No ads. No accounts. No upsells.
 
 [![Latest version](https://img.shields.io/github/v/release/jordyvang61/simple-fasting?label=version&style=flat-square&color=5BD66F&labelColor=30363D)](https://github.com/jordyvang61/simple-fasting/releases/latest)
 ![Android 8 or newer](https://img.shields.io/badge/Android-8%2B-6FB7FF?style=flat-square&labelColor=30363D)
@@ -23,7 +23,7 @@ No ads. No account. No internet access.
 
 ## Why I made this
 
-I wanted a simple fasting timer. No accounts, ads, upsells, questionnaires or personalised plans. Just the time since my last meal and a rough idea of what was happening in my body.
+I wanted to see how long it had been since my last meal and get a rough idea of what was happening in my body. I didn't need a questionnaire or a personalised plan.
 
 Some apps showed me the same stage for six or eight hours. So I used current research to break the timeline down into more stages. Having something new to read every few hours helps me stay motivated, especially early on.
 
@@ -67,7 +67,7 @@ The times are approximate. These processes overlap, and your last meal and activ
 
 ## Privacy
 
-Simple Fasting saves the start time of your current fast on your phone and clears it when you end the fast. There's no history, account or analytics. The app requests no permissions and has no internet access.
+Simple Fasting works offline and requests no permissions. It saves only your start time on your phone and clears it when you end the fast.
 
 ## For developers
 
