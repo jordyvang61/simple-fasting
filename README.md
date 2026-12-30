@@ -41,9 +41,10 @@ For a future start, the dial stays at zero until the time you picked. The timer 
 
 - **A large, easy-to-read timer** that keeps your place when you close the app or restart your phone
 - **A 24-hour dial** that starts a new lap every day while the timer keeps counting total hours
-- **21 stages across seven days**, including ten in the first 24 hours
-- **Up next** shows the next topic and roughly how long until it appears
-- **All stages available from the start** through the ⓘ button, even when the timer is off
+- **25 stages across seven days**, including ten in the first 24 hours
+- **Up next** shows the next stage and roughly how long until you reach it
+- **What you might feel** at each stage, alongside what your body is doing
+- **All stages available from the start** through the ⓘ button, which opens at the stage you're in
 
 ## What changes during a fast?
 

@@ -1,18 +1,36 @@
+"""Builds assets/index.html from app.html and stages.txt.
+
+Each stage in stages.txt is a block separated by a blank line:
+  start hour|title|summary
+  heading|text          (one line for each change)
+  feel|text             (always last)
+"""
 from pathlib import Path
 import json
-root=Path(__file__).resolve().parent
-phases=[]
-for block in (root/'stages.txt').read_text(encoding='utf8').strip().split('\n\n'):
- lines=block.splitlines()
- h,title,lead=lines[0].split('|')
- sections=[line.split('|') for line in lines[2:]]
- assert all(len(s)==2 for s in sections)
- phases.append([int(h),0,'',title,lead,sections,lines[1]])
-for i,p in enumerate(phases):
- end=phases[i+1][0] if i+1<len(phases) else 168
- assert end>p[0]
- p[1]=end
- p[2]=f'{p[0]}–{end} hours'
-html=(root/'app.html').read_text(encoding='utf8').replace('/*DATA*/',json.dumps(phases,ensure_ascii=False))
-(root/'assets').mkdir(exist_ok=True)
-(root/'assets/index.html').write_text(html,encoding='utf8')
+
+END = 168
+root = Path(__file__).resolve().parent
+
+
+def load_stages():
+    stages = []
+    for block in (root / 'stages.txt').read_text(encoding='utf8').strip().split('\n\n'):
+        head, *lines = block.splitlines()
+        start, title, summary = head.split('|')
+        changes = [line.split('|') for line in lines]
+        assert all(len(c) == 2 for c in changes), title
+        key, feel = changes.pop()
+        assert key == 'feel' and changes, title
+        stages.append(dict(start=int(start), title=title, summary=summary, changes=changes, feel=feel))
+    for stage, following in zip(stages, stages[1:] + [dict(start=END)]):
+        stage['end'] = following['start']
+        assert stage['end'] > stage['start'], stage['title']
+    assert stages[0]['start'] == 0
+    return stages
+
+
+if __name__ == '__main__':
+    data = json.dumps(load_stages(), ensure_ascii=False)
+    html = (root / 'app.html').read_text(encoding='utf8').replace('/*DATA*/', data)
+    (root / 'assets').mkdir(exist_ok=True)
+    (root / 'assets/index.html').write_text(html, encoding='utf8', newline='\n')

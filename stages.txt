@@ -1,104 +1,170 @@
-0|Absorbing your meal|Glucose from your meal is arriving in the blood. Insulin rises and the release of stored fat slows.
-Your body is already changing its fuel mix. With carbohydrate coming in, your muscles take up more glucose and your liver turns down its own glucose output.
-A dip in ketones|If you had ketones circulating before you ate, their concentration can fall quite quickly. Less stored fat is reaching the liver, so it has less material to turn into ketones.
-The first hour|Several compounds linked to fat oxidation can drop sharply in the first hour after a mixed meal. Some begin climbing again while you’re still digesting. The meal’s fat and carbohydrate content helps shape that curve.
+0|Absorbing your meal|Glucose is pouring into your blood and insulin is moving it into storage.
+Insulin climbs fast|It pushes glucose into your muscles, liver and fat cells.
+Fat release is switched off|High insulin locks your fat stores, so you’re running mostly on what you just ate.
+Your liver flips to storing|It stops sending glucose out and starts packing it away as glycogen.
+Ketones drop to almost nothing|With so little fat reaching your liver, there’s nothing to make them from.
+feel|Full and settled, maybe a little sleepy.
 
-2|Fat from your meal|Blood sugar may already be settling while fat from the same meal is still entering circulation.
-The different parts of your meal arrive on different schedules. Around three hours after a mixed meal, the amount of meal-derived triglyceride in circulation can be near its peak.
-Two sources of fat|At this point, more fat in the blood can simply reflect digestion. Insulin may still be holding down the release of fat from your own reserves.
-A longer tail|Some of that incoming fat goes straight to working muscles. Some goes into storage. A larger or fattier meal can stretch this part of the picture well past the point when you stop feeling full.
+2|Meal fat hits your blood|Blood glucose is coming back down while the fat from your meal reaches its peak.
+Triglycerides top out|Fat takes longer to absorb than carbs, so it peaks in your blood at around three hours.
+Insulin is past its peak|It’s falling, but still high enough to keep your own fat stores locked.
+Storage is in full swing|Your liver and muscles are still topping up glycogen, and your fat cells are taking in the meal’s fat.
+feel|Comfortable. The full feeling is fading, but real hunger hasn’t started.
 
-4|Liver glycogen peaks|Your liver may still be adding to its glucose reserve several hours after you finished eating.
-Even if your blood glucose is close to where it started, the liver can still be putting away glycogen. After a mixed meal, the high point can come around five hours later.
-A change of direction|As the supply from your gut slows, the balance shifts. More glucose starts leaving the liver than is going into storage.
-Different clocks|A walk after dinner can change how much of that meal your muscles use. Two evenings with the same dinner time can leave you with different amounts of stored fuel.
+4|Liver glycogen peaks|Your liver is about as full as that meal will get it. It’s now flipping from storing glucose to releasing it.
+Insulin is dropping|Glucagon is gaining on it, and that tells your liver to start releasing glucose.
+Fat stores are opening back up|Insulin was holding them shut, and that hold is easing.
+Your gut starts its clean-up cycle|With the meal mostly cleared, strong waves sweep through your stomach and small intestine.
+feel|Rumbling and the first real hunger. It comes in waves and passes.
 
-6|Stored glucose takes over|As the last meal contributes less, your liver supplies more of the glucose moving through your blood.
-Insulin usually settles lower. Glucagon has more influence relative to insulin, favouring the release of glucose from liver glycogen.
-Two routes at once|Your liver is also making glucose from lactate, glycerol and some amino acids. That process is already running while there’s still plenty of glycogen available.
-An overnight difference|The glycogen in your muscles mostly stays available to those muscles. A quiet night can draw down liver glycogen while leaving much of your muscle supply intact.
+6|Running on stored glucose|Your liver is feeding your blood now, using the glycogen it just packed away.
+Liver glycogen is draining|Glucose goes out about as fast as your body burns it, which keeps your blood level steady.
+Your brain gets the biggest share|It burns through roughly 5 grams of glucose an hour.
+Your muscles keep their own supply|Muscle glycogen can’t go back into your blood, so it stays put until those muscles work.
+Fresh glucose is already being made|Your liver is building some from lactate, glycerol and amino acids.
+feel|Hunger comes and goes. A pang here doesn’t mean you’re out of fuel. Your liver has plenty left.
 
-8|Early ketone rise|As more fatty acids reach your liver, small amounts of additional ketones may start appearing in your blood.
-Ketone levels can begin edging up around this point. The early rise is often quite small compared with the change later in a fast.
-A moving balance|Muscles can use ketones as your liver makes them. That means production can increase without a dramatic rise in the amount left circulating.
-The last meal still matters|After a lower-carbohydrate dinner, ketones may rise earlier. A carbohydrate-rich meal can shift that same curve by many hours.
+8|First ketones appear|Enough fat is reaching your liver for it to start turning some into ketones.
+Ketones tick upwards|The rise is small, but it shows up in blood from about eight hours.
+Your muscles grab them early|They burn ketones almost as quickly as your liver makes them, which keeps the level low.
+Insulin keeps sliding|Every drop lets more fat out of storage.
+Glycogen is still doing the heavy lifting|It’s supplying most of your blood glucose and shrinking by the hour.
+feel|Hunger in short bursts, with clear stretches in between.
 
-11|The overnight fuel mix|More of your energy may be coming from fat, even if your appetite is following its usual mealtime schedule.
-By the end of a typical overnight gap, the contribution from your last meal has faded. Fatty acids from storage are supplying more energy while the liver keeps glucose available.
-Why hunger comes in waves|If this overlaps a usual mealtime, ghrelin can rise in anticipation of food and decline again. The intensity of hunger can change while the underlying shift in fuel use continues gradually.
-Morning and evening|Your body clock affects appetite independently of time since eating. The same eleven-hour gap can feel quite different after an early dinner than after an early breakfast.
+12|Appetite hormones shift|Leptin, your fullness hormone, starts to fall while ghrelin fires in bursts.
+Leptin starts its slide|It drops steadily from about 12 hours, long before your body fat has changed. It’s your brain’s first notice that food has stopped coming in.
+Ghrelin comes in waves|It rises when your body expects to be fed, then falls again even though you haven’t eaten.
+Fat is now a major fuel|At rest it’s covering around half of your energy, and that share is growing.
+feel|This can be one of the hungriest stretches. Each wave builds, peaks and fades on its own.
 
-14|Making fresh glucose|Newly made glucose may now supply a substantial share of the glucose entering your bloodstream.
-Around this point, the contribution from fresh glucose can be comparable to the contribution from liver glycogen. The proportions vary considerably between people.
-One fat store, two uses|As stored triglycerides split apart, the fatty acids can fuel muscle. The glycerol released alongside them can become part of a new glucose molecule.
-Carbon on another lap|Some lactate released into your blood travels back to the liver and is rebuilt into glucose. Your muscles can then use that glucose again.
+14|Half your glucose is new|Your liver is making about as much new glucose as it’s releasing from storage.
+New glucose reaches about half|At around 14 hours, roughly 47% of your glucose output is freshly made.
+Lactate gets recycled|Muscle and red blood cells turn glucose into lactate. Your liver rebuilds it into glucose and sends it back out.
+Your fat chips in|Every fat molecule you break down leaves a glycerol backbone, and that becomes glucose too.
+Your blood level barely moves|The supply is changing completely, and the total stays the same.
+feel|Pretty even. This swap happens without you noticing.
 
-16|More fat in the fuel mix|Your muscles can draw more energy from fatty acids while glucose use gradually falls.
-Across the second half of the first day, the balance often tilts further towards fat. There’s no special switch at sixteen hours. The change can be well underway before you notice anything.
-What’s being used|Some fatty acids go straight into muscle for oxidation. Others travel to the liver, where part of that supply can be turned into ketones. Both routes can pick up together.
-Why the same fast can feel different|Earlier activity affects how much glycogen you’ve used and can change the ketone response. Appetite and perceived energy don’t reliably tell you how much fat you’re using.
+16|Muscles lean on fat|Your muscles are burning more fatty acids and leaving glucose for your brain.
+Glucose is being spared|The more fat your muscle cells take in, the less glucose they use.
+Fat goes two ways|Some is burned straight away in muscle. Some goes to your liver, which turns part of it into ketones.
+Your heart is well fed|Fatty acids are its favourite fuel, and there’s plenty around.
+Ketones keep creeping up|They’re still low, but higher than they were a few hours ago.
+feel|Some flat patches and some clear ones.
 
-18|Faster fat release|More stored fat can enter circulation over the next several hours, even while blood glucose changes very little.
-Between roughly 18 and 24 hours, the rate at which fatty acids and glycerol appear in the blood can increase noticeably. This is one of the more distinct shifts measured during the first day.
-A steady glucose reading|As muscle draws more heavily on fat, less glucose is needed for some of its work. At the same time, fresh glucose is replacing more of the supply that previously came from glycogen.
-Release and use|Some released fatty acids are taken back up and stored again. The increased traffic through fat stores is much larger than the net change in body fat.
+18|Fat release surges|Fat is flooding out of storage. This is the biggest jump you’ll get in the first three days.
+Your fat stores open right up|Between 18 and 24 hours, fatty acids and glycerol enter your blood faster and faster.
+You’re in the thick of it|About 60% of the total rise in fat release over a three-day fast happens between 12 and 24 hours.
+Supply runs ahead of demand|You’re releasing more fat than you can burn. The extra gets packed up again, ready for the next round.
+Blood glucose holds steady|Burning more fat takes the pressure off it.
+feel|The surge itself is silent. You’re more likely to notice hunger backing off between waves.
 
-22|Less reliance on glycogen|Making glucose from other compounds can now account for more of your glucose supply than releasing stored glycogen.
-Around 22 hours, estimates put newly made glucose at roughly two thirds of total glucose production on average, with wide individual variation. That fraction refers only to glucose. Much of your energy can come from fat at the same time.
-Water shifts too|Glycogen is stored with water. As the reserve shrinks, some of that water shifts as well. This helps explain why early scale changes can be much faster than changes in fat mass.
-Overlapping fuels|While your liver is supplying glucose, it can also be sending out increasing amounts of ketones. Neither process has to finish before the other gets going.
+22|Stored glucose fades|Your liver’s glycogen is well down, and freshly made glucose has taken over.
+Two thirds is now new|At around 22 hours, about 67% of your glucose output is freshly made.
+Water leaves with the glycogen|Every gram was stored with several grams of water, so your weight can drop quickly here.
+Insulin is nearing its low|It has only a few more hours to fall.
+Ketones are about to take off|The slow climb since hour eight is ready to turn steep.
+feel|More trips to the toilet. A light headache or a flat patch is common.
 
-24|Ketones rise more quickly|The slow rise in circulating ketones can steepen as the liver processes more fatty acids.
-Across the first day, ketone concentrations can change quite modestly. Over the following day the curve can become much steeper, although the timing varies widely.
-Two forms of fuel|Your liver releases both acetoacetate and beta-hydroxybutyrate, often called BHB. The balance between them shifts with conditions inside the liver. A blood ketone reading usually captures only BHB.
-The day’s energy use|Using a greater proportion of fat for energy doesn’t necessarily increase total energy expenditure. One reason is that you’re no longer spending as much energy digesting and processing food.
+24|Ketones take off|The slow build is over. Ketones are now climbing fast.
+The curve turns steep|After a day of small rises, ketones speed up from about 24 hours and keep climbing for days.
+Your brain takes more of them|It uses ketones in proportion to how many are in your blood, so its share grows as they rise.
+Acetone reaches your breath|Some ketones break down into acetone, which you breathe out. That’s where fasting breath comes from.
+Fat release stays high|Your liver has a steady supply to work with.
+feel|A dry mouth or an odd, slightly sweet taste.
 
-30|Lower circulating insulin|Insulin can level out near the low end of its fasting range while ketone levels continue climbing.
-Some measurements over two days put the lowest average insulin readings around 28–32 hours. Different hormones and fuels reach their turning points at different times.
-A changing signal|Even with little additional change in insulin, the continued flow of fatty acids to the liver can support a further rise in ketones.
-Growth hormone|Growth hormone pulses can become larger during fasting without a corresponding rise in IGF-1. The increase in growth hormone alone doesn’t imply that muscle is being built.
+28|Insulin hits its floor|Insulin is at its lowest point of the first two days.
+This is the bottom|After falling for a whole day, it levels out between about 28 and 32 hours.
+Your fat stores are wide open|There’s very little insulin left to hold them shut.
+Salt and water flush out|With insulin this low, your kidneys hold on to less sodium, and water follows. This loss peaks on day two.
+Ketones keep climbing|Insulin has stopped falling, but fat is still streaming into your liver.
+feel|Lighter on the scale, and light-headed if you stand up quickly.
 
-36|Muscle fuel shifts|Muscle is using a different mix of fuels, and its response to insulin can change alongside it.
-Greater fatty acid availability can coincide with muscle taking up less glucose in response to insulin. The amount of insulin circulating and the response to it can both fall together.
-Cellular recycling|At around 36 hours, measurements in human muscle show modest changes in some of the signals linked to autophagy. The response differs with training history.
-What’s still uncertain|Cells recycle components all the time. A buildup of material inside the recycling pathway can mean more is entering or less is being cleared. An elapsed time can’t identify a whole-body peak.
+32|Growth hormone surges|Your pituitary is releasing growth hormone in bigger, more frequent bursts.
+More bursts, and bigger ones|Both the number and the size go up on the second day.
+It pushes out even more fat|Growth hormone and low insulin are now working in the same direction.
+It helps hold on to muscle|It slows the loss of muscle protein while no food is coming in.
+It isn’t building anything|IGF-1, the hormone that normally turns this signal into growth, isn’t rising with it.
+feel|Your energy can swing, switched on for a while and then flat.
 
-42|Fresh glucose predominates|Most of the glucose entering circulation can now be newly made, even as other tissues rely heavily on fat.
-Around 42 hours, newly made glucose has accounted for more than nine tenths of measured glucose production in some human observations. The remaining contribution from liver glycogen can be small.
-A smaller share from storage|The percentage can rise simply because less stored glycogen is being released. The liver doesn’t need to make glucose ever faster for that fraction to grow.
-Separate reserves|Muscle glycogen can still be available for local use. A low contribution from the liver’s reserve tells you little about how much glycogen a particular muscle has left.
+36|Muscle goes fat-first|Your muscles are turning glucose away and running on fat.
+Glucose is saved for your brain|Your muscles stop responding to insulin as strongly. By 48 hours, your body’s sensitivity to it is down by almost half.
+Fat stockpiles inside muscle|More is arriving than you can burn, so muscle cells store it as tiny droplets.
+Recycling signals move|Autophagy is how your cells break down and reuse their own parts. By 36 hours, some of the signals that control it have shifted in muscle.
+Blood glucose finds its low|It reaches its lowest point of the first two days at around 40 hours.
+feel|Heavy legs on stairs or during hard effort. Easy movement still feels fine.
 
-48|Glucose uptake changes|Muscle can temporarily respond less strongly to insulin as it relies more heavily on fat.
-By the second day, lower insulin in the blood can coexist with a reduced ability to take up glucose in response to it. This can be a substantial change over just two days.
-Fuel availability|Circulating fatty acids can follow different patterns in different people, even when measurements of overall fat use look similar. A concentration is only one part of the picture.
-When food returns|Some changes in insulin responsiveness take time to reverse. They can still be measurable after eating resumes, so a reading from this period doesn’t describe your usual baseline.
+42|Almost all glucose is new|More than 90% of the glucose entering your blood is now freshly made.
+Liver glycogen is almost out of the picture|At 42 hours, it supplies only about 7% of your glucose output.
+Your muscles still have some|Their glycogen is separate, and they’re barely touching it at rest.
+Fat is feeding the glucose supply|The more fat you break down, the more glycerol your liver has to build with.
+Ketones take the pressure off|Whatever your brain and muscles get from ketones is glucose your liver doesn’t have to make.
+feel|Hunger can start to lose its edge.
 
-60|Kidneys supply more glucose|The kidneys can now contribute a sizeable part of the glucose entering circulation alongside the liver.
-At about 60 hours, estimates have put the kidneys’ contribution near a fifth to a quarter of total glucose turnover. Their share was much smaller earlier in the fast.
-Different starting materials|The kidneys can use lactate and glutamine to make glucose. This happens alongside their role in balancing acidity as the mix of circulating fuels changes.
-A wider chemical shift|By this point, changes extend well beyond glucose and ketones. Blood measurements also show shifts in compounds tied to amino acid use and the transport of fatty acids.
+48|Thyroid eases off|Your body is turning down its thyroid signal to save energy.
+TSH hits its low|The signal from your brain to your thyroid bottoms out at around day two.
+Active thyroid hormone is falling|T3 drops by somewhere between a quarter and a half by 60 hours.
+T4 gets rerouted|More of it is turned into reverse T3, which is inactive.
+Ketones are now a serious fuel|They’re feeding your muscles, heart and brain all at once.
+feel|Colder than usual, especially your hands and feet.
 
-72|Protein turnover shifts|Muscle protein balance can become more negative even as fatty acids and ketones supply more energy.
-Around three days, muscle can release more of the amino acid phenylalanine into circulation. At the same time, signalling through mTOR, which helps regulate protein building, can fall.
-Several systems at once|Circulating thyroid-related hormones and the sugar chains attached to some blood proteins can change over this period too. They don’t all move in the same direction or on the same schedule.
-Recycling varies by tissue|Different markers of autophagy in muscle can point in opposite directions. A change in one tissue doesn’t tell you what’s happening in every other organ.
+54|Adrenaline picks up|Noradrenaline is rising, and your resting energy burn is going up with it.
+Your engine is running faster|By day three, resting energy use is up by about 14% on day one.
+Noradrenaline is on its way to doubling|It climbs all the way through to day four.
+It keeps fat moving|Noradrenaline tells your fat stores to release more.
+Two signals are pulling against each other|Your thyroid says slow down and noradrenaline says go. For now, noradrenaline is winning.
+feel|Alert or a bit restless, with lighter sleep and a more noticeable heartbeat.
 
-84|The brain uses more ketones|Ketones can now provide a meaningful share of the brain’s energy while glucose remains important.
-After about three and a half days, measured ketone uptake has supplied roughly a quarter of the brain’s energy in a small group of healthy adults. Glucose use fell by a similar proportion.
-A change across the brain|The reduction in glucose use appeared in both grey and white matter. The brain was still drawing on glucose across those regions while taking up much more BHB.
-How it feels|The fuel mix doesn’t predict mental clarity or mood. People can experience concentration and energy quite differently at the same elapsed time.
+60|Kidneys help make glucose|Your kidneys are now supplying about a fifth to a quarter of your glucose.
+Your liver has a partner|The kidneys’ share was much smaller on day one.
+Glutamine is the raw material|Your kidneys strip this amino acid down and turn it into glucose.
+The leftovers get used too|That process makes ammonia, which neutralises the acid that comes with rising ketones. By day three, you’re clearing about three times as much of it.
+feel|Thirst, a dry mouth and stronger-smelling urine.
 
-96|Changes across tissues|By several days, changes in circulating proteins extend beyond the early shifts in glucose and fat use.
-Daily blood measurements during a week without food show a broader pattern of protein changes emerging after the first three days. Some signals shift early, while others take several days to move.
-Different time courses|The proteins involved include some associated with the structures around cells. Their changing levels in the blood reflect several tissues responding on different schedules.
-A wider view|A rising or falling protein concentration can reflect changes in release, use or clearance. That’s why these patterns don’t translate into a single moment of whole-body repair.
+72|Your whole body responds|Three days in, the changes spread well beyond fuel.
+Blood proteins shift in bulk|After one day, only 6 of about 2,900 measured proteins had changed. After two, it was 54. Over the full week, it’s more than 1,000.
+Fatty acids level off|Your fat stores have reached cruising speed. Ketones are still climbing.
+Muscle building is turned down|mTOR, the main switch for building protein, is running low. Your muscles are releasing more amino acids.
+Follistatin peaks|This protein blocks myostatin, your body’s brake on muscle growth. It hits its high at around day three.
+feel|Day three is often the hump. Hunger tends to be quieter on the other side.
 
-120|Gut microbes adapt|With little new food reaching the gut, the mix of nutrients available to microbes changes.
-Over several days, gut microbes have much less access to carbohydrates from food. Some can draw on other material already present in the gut, including compounds from its mucus layer.
-A changing community|The balance between groups of microbes can shift along with the range of compounds they process. These changes have been observed across a week, with no clear onset on a particular day.
-When food returns|Parts of the microbial community can move back towards their earlier composition quite quickly. A substantial temporary shift doesn’t necessarily persist.
+84|Your brain runs on ketones|About a quarter of your brain’s energy is now coming from ketones.
+Its glucose use drops to match|It’s down by about a quarter, right across the brain.
+That saves protein|The less glucose your brain needs, the less protein has to be broken down to make it.
+Its share can keep growing|In fasts lasting weeks, ketones become the brain’s main fuel.
+Noradrenaline has doubled|It’s now about twice what it was on day one.
+feel|Clear and calm for some people, a bit foggy for others.
 
-144|Strength and endurance diverge|Short bursts of strength and sustained aerobic effort can respond very differently over a week.
-Across a seven-day fast, maximal force in brief muscle tests has sometimes stayed close to baseline while peak oxygen uptake fell. The same person can retain a strong single effort and have less capacity for sustained work.
-Fuel demands change with intensity|At higher intensities, muscles rely more heavily on carbohydrate. A greater reliance on fat at rest doesn’t guarantee the same ability to meet the energy demands of hard exercise.
-Body composition|Changes in measured lean mass over a week include water and glycogen as well as protein. A single measurement can’t separate those contributions.
+96|Leptin bottoms out|Your fullness hormone is at its lowest point of the week.
+It has fallen much further than your body fat|In lean men, leptin was already down by about 80% after three days.
+The salt flush is ending|Aldosterone is rising, and your kidneys are holding on to sodium again.
+The scale slows down|The early rush of water and glycogen is mostly behind you.
+Ketones are still rising|They keep climbing right through the week.
+feel|Hunger is often just background noise. Standing up fast can still make you dizzy.
+
+108|Growth hormone triples|Across day five, you’re putting out about three times your normal growth hormone.
+Nearly twice as many bursts|About 10 a day, up from 6. Each one peaks about twice as high.
+IGF-1 has dropped|It’s down by about 40% since day one, so the growth side stays switched off.
+There’s far more fat in your blood|Fatty acids are more than three times their day-one level.
+Blood glucose has settled lower|It’s about a third below day one, with ketones covering the gap.
+feel|Slow and steady. Everything takes a little more effort.
+
+120|Gut microbes change over|With no food arriving, a different mix of bacteria is taking over your gut.
+Fibre eaters lose ground|The species that live on your meals are running short.
+Mucus eaters gain ground|Others can feed on the mucus lining of your gut, so they cope better.
+Your own gut is on standby|There’s almost nothing to digest or absorb.
+feel|Empty and light more than hungry. Going days without a bowel movement is normal here.
+
+132|Protein burn slows|Your body is cutting back on how much protein it breaks down.
+Less nitrogen is leaving|Nitrogen in your urine tracks the protein you’re burning. It starts dropping late in the week.
+Ketones make it possible|Your brain needs less glucose, so less protein gets turned into it.
+Fat is carrying the load|Most of your energy now comes from fat, either directly or as ketones.
+Your brain leaves a trace in your blood|Tenascin-R comes from the scaffolding around brain cells. It’s one of the clearest movers of the whole fast, and nobody knows exactly why yet.
+feel|Low, even energy.
+
+156|Stamina drops|You can still produce a strong single effort. Keeping it going is the hard part.
+Peak strength is close to normal|Short, maximum efforts hold up across seven days.
+Endurance takes a hit|Peak oxygen uptake is down by about 13% after a week.
+Glycogen is the reason|Long, hard efforts depend on carbohydrate, and you’re low on it.
+Ketones are at their highest|They’ve been climbing for the entire week.
+The week adds up|Twelve people who fasted for seven days lost 5.7 kg on average, a lot of it water.
+feel|Fine at rest, puffed quickly on hills and stairs.
